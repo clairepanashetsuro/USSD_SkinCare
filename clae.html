@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Clae's USSD Simulator</title>
+    <link rel="stylesheet" href="clae.css">
+</head>
+<body>
+
+    <div class="phone-container">
+        <div class="screen">
+            
+            <div id="dialerView" class="dialer-view">
+                <input type="text" id="serviceCode" class="service-input" value="*1704#">
+                <button class="dial-btn" onclick="startSession()">Dial Code</button>
+            </div>
+
+            <div id="ussdDialog" class="ussd-dialog">
+                <div id="menuText" class="menu-text">Loading...</div>
+                <input type="text" id="userInput" placeholder=" Enter Your Response...">
+                <div class="action-buttons">
+                    <button class="btn-cancel" onclick="resetSimulator()">Cancel</button>
+                    <button class="btn-send" onclick="sendInput()">Send</button>
+                </div>
+            </div>
+
+        </div>
+    </div>
+
+    <script src="clae.js"></script>
+</body>
+</html>

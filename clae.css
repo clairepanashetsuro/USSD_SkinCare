@@ -1,0 +1,137 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    background-image: url('clae.jpg');
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+
+
+.phone-container {
+    width: 320px;
+    height: 600px;
+    background: black;
+    border-radius: 36px;
+    padding: 12px;
+    box-shadow: 0 10px 20px rgba(0, 0, 0, 0.3);
+}
+
+.screen {
+    width: 100%;
+    height: 100%;
+    background: #fec2e6;
+    border-radius: 24px;
+    padding: 20px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    overflow: hidden;
+}
+
+.dialer-view {
+    display: flex;
+    flex-direction: column;
+    height: 100%;
+    justify-content: center;
+    align-items: center;
+    gap: 15px;
+}
+
+.service-input {
+    width: 100%;
+    padding: 8px;
+    border: 3px solid #e609af;
+    border-radius: 4px;
+    text-align: center;
+    font-size: 18px;
+}
+
+.dial-btn {
+    width: 80%;
+    padding: 12px;
+    background: #eb49b5;
+    color: #ffffff;
+    border: none;
+    border-radius: 20px;
+    font-size: 16px;
+    cursor: pointer;
+    font-weight: bold;
+    transition: background 0.2s;
+}
+
+.dial-btn:hover {
+    background: #7f155c;
+}
+
+.ussd-dialog {
+    background: #fec2e6;
+    border: 4px solid black;
+    border-radius: 12px;
+    padding: 15px;
+    display: none;
+    margin-top: auto;
+    margin-bottom: auto;
+    width: 100%;
+}
+
+.menu-text {
+    white-space: pre-line;
+    font-size: 14px;
+    margin-bottom: 15px;
+    color: black;
+    line-height: 1.4;
+}
+
+#userInput {
+    width: 100%;
+    padding: 8px;
+    border: 1px solid black;
+    border-radius: 4px;
+    margin-bottom: 15px;
+    background-color: rgb(248, 160, 226);
+    
+}
+
+.action-buttons {
+    display: flex;
+    justify-content: space-between;
+    gap: 10px;
+}
+
+.action-buttons button {
+    flex: 1;
+    padding: 8px;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    font-weight: bold;
+    font-size: 14px;
+}
+
+.btn-cancel {
+    background: black;
+    color: aliceblue;
+}
+
+.btn-cancel:hover {
+    background: rgb(6, 6, 64);
+}
+
+.btn-send {
+    background: #b52696;
+    color: #ffffff;
+}
+
+.btn-send:hover {
+    background: #e15cc4;
+}
